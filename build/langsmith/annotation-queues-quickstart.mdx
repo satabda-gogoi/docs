@@ -1,0 +1,46 @@
+---
+title: Annotation queues quickstart
+sidebarTitle: Quickstart
+description: Create an annotation queue in LangSmith, send it a trace, review the trace, and find the feedback you saved.
+---
+
+In this quickstart, you create an [annotation queue](/langsmith/annotation-queues-overview) in the [LangSmith UI](https://smith.langchain.com?utm_source=docs&utm_medium=cta&utm_campaign=langsmith-signup&utm_content=langsmith-annotation-queues-quickstart), send it a trace, review the trace, and find the feedback you saved.
+
+## 1. Create a queue
+
+In the left sidebar, click **Annotation Queues**, then click **+ Annotation Queue**. If a menu opens, choose **Create annotation queue**. Enter a **Name** for the queue.
+
+## 2. Add a rubric question
+
+Under **Feedback Rubric**, click **Add rubric item** > **Create new**. Create a categorical tag named `correctness` with two categories: `Correct` (score `1`) and `Incorrect` (score `0`). In the rubric item description, enter "Choose Correct if the output answers the input accurately. Otherwise, choose Incorrect." Click **Create** to save the queue.
+
+## 3. Send a trace to the queue
+
+In your agent environment, go to **Tracing** > **Traces** and select the checkbox on one trace. At the bottom of the page, click **Add to Annotation Queue** and select your queue.
+
+## 4. Review the trace
+
+Open your queue and select the item under **For you**. Choose **Correct** or **Incorrect**, then click **Done**.
+
+## 5. Find your feedback
+
+Select **Completed**, then select the item to see your answer. LangSmith saves it as feedback on the trace.
+
+## Next steps
+
+- [Choose what to review](/langsmith/annotation-queues#choose-what-to-review): Decide which traces, runs, or threads need a person's judgment.
+- [Add items automatically](/langsmith/annotation-queues#add-items-automatically): Send matching runs to the queue with an automation rule, such as every run that raises an error.
+- [Build a rubric](/langsmith/annotation-queues#build-a-rubric): Add more rubric items, require answers, and show follow-up questions with conditions.
+- [Configure collaborator settings](/langsmith/annotation-queues#collaborator-settings): Have more than one person review each item.
+- [Find submitted feedback](/langsmith/annotation-queues#find-submitted-feedback): Use review results on your traces, in a CSV export, or in a dataset.
+
+---
+
+<div className="source-links">
+<Callout icon="terminal-2">
+    [Connect these docs](/use-these-docs) to your agent of choice via MCP for real-time answers.
+</Callout>
+<Callout icon="edit">
+    [Edit this page on GitHub](https://github.com/langchain-ai/docs/edit/main/src/langsmith/annotation-queues-quickstart.mdx) or [file an issue](https://github.com/langchain-ai/docs/issues/new/choose).
+</Callout>
+</div>
